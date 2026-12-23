@@ -13,16 +13,17 @@
 <p class="sprache"><a href="../datenschutz/" lang="de">Deutsche Fassung</a></p>
 
 <h1>Privacy Policy</h1>
-<p class="untertitel">for the app <strong>Tages-Tracker</strong> (iOS and Android)<br>Last updated: 26 November 2026</p>
+<p class="untertitel">for the app <strong>Tages-Tracker</strong> (iOS and Android)<br>Last updated: 23 December 2026</p>
 <p><em>This is a translation. In case of doubt, the <a href="../datenschutz/">German version</a> prevails.</em></p>
 
 <section class="kurz">
 <h2>Summary</h2>
 <ul>
-<li>Everything you enter in the app stays <strong>on your device</strong>. There is no account, no server of my own and no cloud sync.</li>
+<li>Everything you enter in the app is stored <strong>only on your device</strong>. There is no account, no server of my own and no cloud sync.</li>
 <li>The app contains <strong>no advertising, no analytics or tracking tools</strong> and sends no crash reports to third parties.</li>
 <li>As the developer, I have <strong>no access</strong> to your entries.</li>
-<li>The only network connection the app itself makes is checking for app updates with the service provider Expo (see section 4).</li>
+<li>The AI assistant (beta) works either with the language model <strong>on your device</strong> or with an <strong>AI provider you set up yourself</strong>. Only in the second case does the app send content to that provider, and only after you have given explicit consent (see section 4).</li>
+<li>Without an AI provider set up, the only network connection the app itself makes is checking for app updates with the service provider Expo (see section 5).</li>
 </ul>
 </section>
 
@@ -45,7 +46,7 @@ Email: <a href="mailto:rasmus2@abelcall.de">rasmus2@abelcall.de</a>
 <li>mood and stress ratings, notes and end-of-day check-outs,</li>
 <li>your settings (e.g. day boundary, appearance, reminders).</li>
 </ul>
-<p>Some of this information may allow conclusions about your health or sex life and may therefore fall under the special categories of personal data (Art.&nbsp;9 GDPR). <strong>All of this data is stored exclusively in a local database on your device</strong> and is also analysed there (insights, correlations, statistics). It is not transmitted to me or to third parties. I have no way to view, restore or delete it.</p>
+<p>Some of this information may allow conclusions about your health or sex life and may therefore fall under the special categories of personal data (Art.&nbsp;9 GDPR). <strong>All of this data is stored exclusively in a local database on your device</strong> and is also analysed there (insights, correlations, statistics). It is not transmitted to me, and it is transmitted to third parties only if you set up an AI provider yourself (see section 4). I have no way to view, restore or delete it.</p>
 <p>Processing on your device takes place so that the app can provide the features you want. To the extent the GDPR applies at all, the legal basis is Art.&nbsp;6(1)(b) GDPR (contract of use) and, for special categories, your explicit consent under Art.&nbsp;9(2)(a) GDPR, which you give by entering the data yourself and can withdraw at any time by deleting the entries or the app.</p>
 <p>The data may also become part of the device backup you have set up with Apple (iCloud Backup) or Google (Android backup). The privacy policies of those providers apply to that.</p>
 
@@ -53,7 +54,7 @@ Email: <a href="mailto:rasmus2@abelcall.de">rasmus2@abelcall.de</a>
 <p>The app only requests permissions when you use the corresponding feature. You can revoke them at any time in the system settings; the rest of the app keeps working.</p>
 <dl>
 <dt>Calendar</dt>
-<dd>If you turn on the calendar connection, the app reads events from the calendars you select to show them in the day view and, if you wish, adds tasks with a time as events. Events are only displayed on the device and are not transmitted. Whether the calendar itself syncs with a service (e.g. iCloud, Google) is determined by your calendar settings, not by the app.</dd>
+<dd>If you turn on the calendar connection, the app reads events from the calendars you select to show them in the day view and, if you wish, adds tasks with a time as events. Events are displayed on the device and are not transmitted, unless you allow an AI provider to read them in the assistant (see section 4). Whether the calendar itself syncs with a service (e.g. iCloud, Google) is determined by your calendar settings, not by the app.</dd>
 <dt>Notifications</dt>
 <dd>Reminders are scheduled as local notifications directly on the device. No Apple or Google push services are used and no device tokens are transmitted.</dd>
 <dt>Face ID, Touch ID, fingerprint</dt>
@@ -66,33 +67,61 @@ Email: <a href="mailto:rasmus2@abelcall.de">rasmus2@abelcall.de</a>
 <dd>The app contains links to support services (e.g. crisis helplines). If you tap them, your phone app or browser opens; the privacy policies of the pages visited apply.</dd>
 </dl>
 
-<h2>4. App updates via Expo</h2>
+<h2>4. Assistant and AI (beta)</h2>
+<p>The assistant answers questions about your entries and changes entries at your request. On supported iPhones the app can also fill in tasks from a sentence. You can switch AI off completely at any time under <em>Settings › Assistants &amp; AI</em>; it is off for minors.</p>
+<dl>
+<dt>On-device language model</dt>
+<dd>On supported iPhones the app uses Apple's language model that runs directly on the device (Apple Intelligence, on-device). Your input and entries are not transmitted. Filling in tasks from a sentence always uses this model.</dd>
+<dt>AI provider with your own key (optional)</dt>
+<dd>In the assistant you can set up an AI provider with your own API key, for example IONOS, OVHcloud, Hetzner, STACKIT, Mistral, OpenRouter or a server of your own. Unless you do so, nothing is sent to a provider. The app sends your requests directly from the device to the provider; I do not receive them. The contract for using the service is between you and the provider.</dd>
+<dt>What data goes to the provider</dt>
+<dd>
+<ul>
+<li><strong>With every request:</strong> your message and the conversation so far, date, time and time zone, information about the current day (e.g. day load, running focus session, check-out status), the names of your active habits, goals, categories, recurring tasks and open tasks, and your memory sentences if memory is switched on.</li>
+<li><strong>Where needed for the answer:</strong> further details about tasks, habits, goals and insights.</li>
+<li><strong>Only after you grant read permission:</strong> wellbeing (e.g. mood, stress, sleep), notes and check-out texts, and calendar events.</li>
+<li><strong>For technical reasons:</strong> your IP address and your API key, which allows the provider to link the request to your account.</li>
+</ul>
+</dd>
+<dd>Even the names of habits or tasks may allow conclusions about your health or sex life. By default, the app withholds entries marked as private from such providers. Anything you type into the chat yourself is always sent. You can block individual areas for the AI entirely.</dd>
+<dt>Legal basis and withdrawal</dt>
+<dd>Data is transmitted only with your explicit consent (Art.&nbsp;6(1)(a) and Art.&nbsp;9(2)(a) GDPR), which you give when setting up the provider. You withdraw it with effect for the future by removing the provider in the app; this also deletes the key and the read permissions.</dd>
+<dt>Storage by the provider and third countries</dt>
+<dd>Whether and for how long the provider stores data, whether it uses data for training and in which country it processes data depends on its terms. Please read them before setting it up. Depending on the provider, in particular with OpenRouter, data may reach countries outside the EU where a lower level of data protection may apply. During setup the app shows the provider's location and its own statements; I cannot guarantee that these are accurate.</dd>
+<dt>What stays on the device</dt>
+<dd>Saved conversations and the log of changes are stored in the on-device database and are part of your backup. The API key is stored only in the device's protected key storage and is not part of the backup.</dd>
+<dt>Limits</dt>
+<dd>The assistant can make mistakes. It is not a medical device and gives no medical assessments; it never records mood, stress or sleep itself.</dd>
+</dl>
+
+<h2>5. App updates via Expo</h2>
 <p>The app is built with the Expo framework and can receive smaller updates without a new store download (EAS Update). For this, at launch it asks the servers of <strong>650 Industries, Inc. (Expo)</strong>, Palo Alto, USA, whether a new version is available. The following is transmitted for technical reasons:</p>
 <ul>
 <li>your IP address,</li>
 <li>platform (iOS or Android), app version, update channel and identifier of the installed update,</li>
 <li>a randomly generated installation identifier that is not linked to your name, account or device and is only used to count installations.</li>
 </ul>
-<p><strong>No content from the app</strong> is transmitted. The legal basis is Art.&nbsp;6(1)(f) GDPR; my legitimate interest is being able to fix bugs quickly and keep the app secure. As Expo is based in the USA, data may be transferred to a third country; this takes place on the basis of the safeguards provided by Expo (in particular EU Standard Contractual Clauses). More information: <a href="https://expo.dev/privacy">expo.dev/privacy</a>.</p>
+<p><strong>No content from the app</strong> is transmitted to Expo. The legal basis is Art.&nbsp;6(1)(f) GDPR; my legitimate interest is being able to fix bugs quickly and keep the app secure. As Expo is based in the USA, data may be transferred to a third country; this takes place on the basis of the safeguards provided by Expo (in particular EU Standard Contractual Clauses). More information: <a href="https://expo.dev/privacy">expo.dev/privacy</a>.</p>
 
-<h2>5. App Store and Google Play</h2>
+<h2>6. App Store and Google Play</h2>
 <p>The app is distributed through Apple's App Store and Google Play. For downloads, purchases and reviews, as well as crash and usage statistics you have enabled in the operating system, Apple and Google process data under their own responsibility. I only receive aggregated statistics that cannot be traced back to you. The privacy policies of <a href="https://www.apple.com/legal/privacy/">Apple</a> and <a href="https://policies.google.com/privacy">Google</a> apply.</p>
 
-<h2>6. Contact by email</h2>
+<h2>7. Contact by email</h2>
 <p>If you write to me, I process your email address and the content of your message to respond to your request (Art.&nbsp;6(1)(b) or (f) GDPR). The message is deleted once it has been dealt with, unless statutory retention obligations apply.</p>
 
-<h2>7. Retention and deletion</h2>
+<h2>8. Retention and deletion</h2>
 <p>The data in the app remains on your device until you delete it in the app or uninstall the app. Uninstalling removes all of the app's data from the device, including widget data. Backup or export files you have created and device backups are not affected and you may need to delete them yourself.</p>
+<p>If you have set up an AI provider, remove it in the app before uninstalling: an API key in the iPhone keychain can survive uninstallation. How long the provider stores data depends on its terms.</p>
 
-<h2>8. Children</h2>
+<h2>9. Children</h2>
 <p>The app is not directed at children under 16 and does not knowingly collect data from children.</p>
 
-<h2>9. Your rights</h2>
+<h2>10. Your rights</h2>
 <p>You have the right of access (Art.&nbsp;15 GDPR), rectification (Art.&nbsp;16), erasure (Art.&nbsp;17), restriction of processing (Art.&nbsp;18), data portability (Art.&nbsp;20) and to object to processing based on legitimate interests (Art.&nbsp;21). You can withdraw consent at any time with effect for the future (Art.&nbsp;7(3)).</p>
-<p>Because your app data is only on your device, you can exercise most of these rights directly yourself: view it in the app, export it via the backup, delete it in the app or by uninstalling. For anything else, an email to the address above is enough.</p>
+<p>Because your app data is stored only on your device, you can exercise most of these rights directly yourself: view it in the app, export it via the backup, delete it in the app or by uninstalling. For data you have sent to an AI provider, contact that provider. For anything else, an email to the address above is enough.</p>
 <p>You also have the right to lodge a complaint with a data protection supervisory authority (Art.&nbsp;77 GDPR), for example the authority where you live or the authority responsible for me: the State Commissioner for Data Protection and Freedom of Information of North Rhine-Westphalia (Landesbeauftragte für Datenschutz und Informationsfreiheit NRW), Kavalleriestraße 2–4, 40213 Düsseldorf, <a href="https://www.ldi.nrw.de">www.ldi.nrw.de</a>.</p>
 
-<h2>10. Changes</h2>
+<h2>11. Changes</h2>
 <p>If the app or the legal situation changes, I will update this policy. The version published here applies; the date above shows when it was last updated.</p>
 </main>
 </body>
